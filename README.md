@@ -1,1 +1,1 @@
-- Learn TypeScript data types, Git & GitHub practice
+- Learn TypeScript: Variables, data types, Git & GitHub practice
